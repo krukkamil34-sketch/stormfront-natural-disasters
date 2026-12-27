@@ -1,0 +1,61 @@
+name: Test w grze
+on:
+  push:
+    branches: [kataklizm-2]
+permissions:
+  contents: read
+concurrency:
+  group: test-w-grze
+  cancel-in-progress: true
+jobs:
+  budowanie:
+    runs-on: ubuntu-latest
+    outputs:
+      client: ${{ steps.plan.outputs.client }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '21' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { cache-read-only: false }
+      - id: plan
+        run: echo "client=$(tr -d '\n' < dev/ci-client.json)" >> "$GITHUB_OUTPUT"
+      - run: chmod +x gradlew && ./gradlew build compileDevJava --no-configuration-cache --console=plain
+      - uses: actions/upload-artifact@v4
+        with: { name: jar, path: build/libs/*.jar, retention-days: 3 }
+  klient:
+    needs: budowanie
+    if: needs.budowanie.outputs.client != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        scenariusz: ${{ fromJson(needs.budowanie.outputs.client) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '21' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { cache-read-only: true }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq xvfb libgl1-mesa-dri libglx-mesa0 libgl1 libopenal1 libflite1 imagemagick
+      - run: |
+          mkdir -p run/client-test/config
+          cp dev/client/options.txt run/client-test/options.txt
+          cp dev/client/fml.toml run/client-test/config/fml.toml
+          chmod +x gradlew
+      - name: Minecraft
+        env:
+          LIBGL_ALWAYS_SOFTWARE: '1'
+          GALLIUM_DRIVER: llvmpipe
+          ALSOFT_DRIVERS: 'null'
+        run: timeout 2400 xvfb-run -a -s "-screen 0 1280x720x24" ./gradlew runClientTest -Pscenario=dev/scenarios/${{ matrix.scenariusz }}.txt --no-configuration-cache --console=plain
+      - if: always()
+        run: |
+          mkdir -p wynik
+          for f in run/client-test/shots/*.png; do [ -e "$f" ] && convert "$f" -quality 88 "wynik/$(basename "${f%.png}").jpg"; done
+          cp run/client-test/logs/latest.log wynik/ 2>/dev/null || true
+          cp run/client-test/crash-reports/* wynik/ 2>/dev/null || true
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: 'klient-${{ matrix.scenariusz }}', path: wynik, retention-days: 3 }

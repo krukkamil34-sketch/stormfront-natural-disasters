@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+[[mods]]
+modId="kataklizmdev"
+version="1.0.0"
+displayName="Kataklizm: testy"
+description="Automatyczne testy w grze"

@@ -1,0 +1,25 @@
+# Punkt odniesienia: jak wygląda dotychczasowa wersja 1.4.0
+world stara 20261227 normal creative
+wait 40
+cmd gamerule doDaylightCycle false
+cmd time set 3000
+cmd dev biome minecraft:plains
+fly on
+cmd tp @s ~ ~12 ~ 0 5
+chunks 1200
+shot 00-teren
+stats teren
+cmd kataklizm start tornado 4
+wait 500
+shot 01-tornado
+cmd tp @s ~ ~ ~ 90 5
+wait 20
+shot 02-tornado-90
+cmd tp @s ~ ~ ~ 180 5
+wait 20
+shot 03-tornado-180
+cmd tp @s ~ ~ ~ 270 5
+wait 20
+shot 04-tornado-270
+stats tornado
+quit
