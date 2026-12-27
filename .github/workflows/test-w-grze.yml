@@ -12,6 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       client: ${{ steps.plan.outputs.client }}
+      server: ${{ steps.plan.outputs.server }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -19,10 +20,18 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with: { cache-read-only: false }
       - id: plan
-        run: echo "client=$(tr -d '\n' < dev/ci-client.json)" >> "$GITHUB_OUTPUT"
-      - run: chmod +x gradlew && ./gradlew build compileDevJava --no-configuration-cache --console=plain
-      - uses: actions/upload-artifact@v4
-        with: { name: jar, path: build/libs/*.jar, retention-days: 3 }
+        run: |
+          echo "client=$(tr -d '\n' < dev/ci-client.json)" >> "$GITHUB_OUTPUT"
+          echo "server=$(tr -d '\n' < dev/ci-server.json)" >> "$GITHUB_OUTPUT"
+      - run: |
+          set -o pipefail
+          mkdir -p wynik
+          chmod +x gradlew
+          ./gradlew build compileDevJava --no-configuration-cache --console=plain 2>&1 | tee wynik/build.log
+          cp build/libs/*.jar wynik/
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: budowanie, path: wynik, retention-days: 3 }
   klient:
     needs: budowanie
     if: needs.budowanie.outputs.client != '[]'
@@ -49,13 +58,65 @@ jobs:
           LIBGL_ALWAYS_SOFTWARE: '1'
           GALLIUM_DRIVER: llvmpipe
           ALSOFT_DRIVERS: 'null'
-        run: timeout 2400 xvfb-run -a -s "-screen 0 1280x720x24" ./gradlew runClientTest -Pscenario=dev/scenarios/${{ matrix.scenariusz }}.txt --no-configuration-cache --console=plain
-      - if: always()
         run: |
           mkdir -p wynik
+          set -o pipefail
+          timeout 2400 xvfb-run -a -s "-screen 0 1280x720x24" ./gradlew runClientTest -Pscenario=dev/scenarios/${{ matrix.scenariusz }}.txt --no-configuration-cache --console=plain 2>&1 | tail -n 400 > wynik/gradle.log
+      - if: always()
+        run: |
           for f in run/client-test/shots/*.png; do [ -e "$f" ] && convert "$f" -quality 88 "wynik/$(basename "${f%.png}").jpg"; done
           cp run/client-test/logs/latest.log wynik/ 2>/dev/null || true
           cp run/client-test/crash-reports/* wynik/ 2>/dev/null || true
+          cp run/client-test/*.csv wynik/ 2>/dev/null || true
       - if: always()
         uses: actions/upload-artifact@v4
         with: { name: 'klient-${{ matrix.scenariusz }}', path: wynik, retention-days: 3 }
+  serwer:
+    needs: budowanie
+    if: needs.budowanie.outputs.server != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        scenariusz: ${{ fromJson(needs.budowanie.outputs.server) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '21' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { cache-read-only: true }
+      - run: |
+          mkdir -p run/server-test wynik
+          cp dev/server/* run/server-test/
+          chmod +x gradlew
+          set -o pipefail
+          timeout 2400 ./gradlew runServerTest -Pscenario=dev/scenarios/${{ matrix.scenariusz }}.txt --no-configuration-cache --console=plain 2>&1 | tail -n 400 > wynik/gradle.log
+      - if: always()
+        run: |
+          cp run/server-test/logs/latest.log wynik/ 2>/dev/null || true
+          cp run/server-test/crash-reports/* wynik/ 2>/dev/null || true
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: 'serwer-${{ matrix.scenariusz }}', path: wynik, retention-days: 3 }
+  # Zostawia zawsze jeden komplet wyników na pomocniczej gałęzi (bez historii).
+  zbierz:
+    needs: [budowanie, klient, serwer]
+    if: always() && !cancelled()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: wynik }
+      - env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd wynik
+          echo "${{ github.run_id }} ${{ github.sha }}" > przebieg.txt
+          git init -q -b kataklizm-2-testy
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "Wyniki testow ${{ github.run_id }}"
+          git push -q --force "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}.git" kataklizm-2-testy
