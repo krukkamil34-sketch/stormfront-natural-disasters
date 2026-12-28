@@ -59,7 +59,7 @@ final class Ambience {
                 stop();
                 return;
             }
-            source.measure(mix, FogFx.camera().getPosition());
+            source.measure(mix, FogFx.view().getPosition());
             volume += (mix.volume - volume) * 0.09f;
             pitch += (mix.pitch - pitch) * 0.08f;
             x += (mix.x - x) * 0.2;
@@ -139,7 +139,7 @@ final class Ambience {
 
     static void tick(Minecraft mc) {
         if (mc.level == null || mc.player == null || mc.isPaused()) return;
-        Vec3 c = FogFx.camera().getPosition();
+        Vec3 c = FogFx.view().getPosition();
         for (int i = 0; i < TRACKS.size(); i++) {
             Loop l = PLAYING[i];
             if (l != null && !l.isStopped() && mc.getSoundManager().isActive(l)) continue;

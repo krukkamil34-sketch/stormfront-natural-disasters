@@ -109,5 +109,5 @@ final class FogFx {
 
     static float outside() { return outside; }
 
-    static Camera camera() { return Minecraft.getInstance().gameRenderer.getMainCamera(); }
+    static Camera view() { return Minecraft.getInstance().gameRenderer.getMainCamera(); }
 }

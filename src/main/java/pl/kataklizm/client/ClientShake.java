@@ -9,7 +9,7 @@ final class ClientShake {
     private ClientShake() {}
 
     static float tornado() {
-        Vec3 c = FogFx.camera().getPosition();
+        Vec3 c = FogFx.view().getPosition();
         float best = 0;
         for (Storm s : ClientSky.storms()) {
             if (s.kind() != Kind.TORNADO) continue;
