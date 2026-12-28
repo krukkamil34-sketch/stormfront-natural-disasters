@@ -126,6 +126,13 @@ public final class Damage {
         if (world.flood != null) world.flood.touched(p);
     }
 
+    /** Pokazuje graczom rozpad bloku, który już zniknął ze świata. */
+    public void shards(BlockPos p, BlockState s, byte cause) {
+        if (tornPos[cause].size() > 400) return;
+        tornPos[cause].add(p.asLong());
+        tornState[cause].add(Block.getId(s));
+    }
+
     // ------------------------------------------------------------------ zawalanie
 
     /** Zgłasza, że w tym miejscu coś zniknęło: sąsiedzi mogli stracić podparcie. */

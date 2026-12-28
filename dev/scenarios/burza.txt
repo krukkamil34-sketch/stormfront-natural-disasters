@@ -1,0 +1,49 @@
+world burza 20261227 normal spectator
+wait 40
+cmd gamerule doDaylightCycle false
+cmd gamerule sendCommandFeedback false
+cmd gamerule doMobSpawning false
+cmd time set 5000
+cmd dev open 12 minecraft:plains
+cmd tp @s ~ ~5 ~ 0 -12
+cmd kataklizm pogoda umiarkowanie
+hud off
+chunks 1200
+cmd kataklizm start burza 4
+wait 260
+shot 01-nadciaga
+wait 500
+shot 02-ulewa
+stats burza
+cmd kataklizm stop
+wait 60
+cmd kataklizm start grad 4
+wait 700
+cmd tp @s ~ ~-3 ~ 0 20
+wait 20
+shot 03-grad
+wait 300
+shot 04-grad2
+stats grad
+cmd kataklizm stop
+cmd dev open 14 minecraft:savanna
+cmd kataklizm pogoda pogodnie
+chunks 900
+cmd kataklizm start upal 4
+wait 500
+shot 05-upal
+cmd kataklizm stop
+cmd kataklizm pogoda mgla
+wait 60
+shot 06-mgla
+cmd kataklizm pogoda deszcz
+wait 60
+shot 07-deszcz
+cmd kataklizm pogoda pogodnie
+cmd time set 12600
+wait 60
+shot 08-zachod
+cmd time set 18000
+wait 60
+shot 09-noc
+quit

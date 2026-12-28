@@ -1,0 +1,28 @@
+world zamiec 20261227 normal spectator
+wait 40
+cmd gamerule doDaylightCycle false
+cmd gamerule sendCommandFeedback false
+cmd gamerule doMobSpawning false
+cmd time set 5000
+cmd dev open 14 minecraft:snowy_plains
+wait 40
+cmd place structure minecraft:village_snowy ~ ~ ~
+wait 40
+cmd tp @s ~ ~5 ~ 0 6
+cmd kataklizm pogoda pochmurno
+hud off
+chunks 1200
+shot 00-przed
+cmd kataklizm start zamiec 4
+wait 250
+shot 01-12s
+wait 500
+shot 02-37s
+stats zamiec
+wait 1500
+shot 03-112s
+cmd kataklizm stop
+cmd kataklizm pogoda pogodnie
+wait 200
+shot 04-zaspy
+quit

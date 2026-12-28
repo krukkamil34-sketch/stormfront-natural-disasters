@@ -1,29 +1,41 @@
-world tornado 20261227 normal creative
+world tornado 20261227 normal spectator
 wait 40
 cmd gamerule doDaylightCycle false
 cmd gamerule sendCommandFeedback false
-cmd time set 3500
-cmd dev biome minecraft:plains
-fly on
-cmd tp @s ~ ~9 ~ 0 -8
+cmd gamerule doMobSpawning false
+cmd time set 4000
+cmd dev open 12 minecraft:plains
 cmd kataklizm pogoda umiarkowanie
-chunks 1200
-shot 00-chmury
-stats teren
-cmd kataklizm start tornado 4 150 0
-wait 60
-shot 01-alarm
+wait 40
+cmd place structure minecraft:village_plains ~ ~ ~
 hud off
-wait 420
-cmd tp @s ~ ~ ~ 0 -14
-wait 10
-shot 02-lej-24s
-stats tornado
+chunks 1200
+stats teren
+cmd kataklizm start tornado 4 130 0
+wait 240
+cmd dev cam 210 14 60 60
+wait 25
+shot 01-tworzenie
 wait 200
-shot 03-lej-34s
+cmd dev cam 170 5 75 48
+wait 30
+shot 02-lej-daleko
+wait 60
+cmd dev cam 80 4 80 30
+wait 30
+shot 03-lej-blisko
+stats lej
+wait 60
+cmd dev cam 60 22 100 12
+wait 25
+shot 04-podstawa
+wait 60
+cmd dev cam 120 40 180 10
+wait 25
+shot 05-wioska-z-gory
 wait 200
-shot 04-lej-44s
-wait 160
-shot 05-lej-52s
-stats tornado2
+cmd dev cam 120 40 180 10
+wait 25
+shot 06-wioska-po
+stats lej2
 quit

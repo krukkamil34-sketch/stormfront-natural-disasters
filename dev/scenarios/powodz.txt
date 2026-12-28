@@ -1,0 +1,23 @@
+world powodz 20261227 normal spectator
+wait 40
+cmd gamerule doDaylightCycle false
+cmd gamerule sendCommandFeedback false
+cmd gamerule doMobSpawning false
+cmd time set 4000
+cmd dev biome minecraft:river
+cmd tp @s ~ ~12 ~ 45 25
+hud off
+chunks 1200
+shot 00-przed
+cmd kataklizm start powodz 4
+wait 500
+shot 01-25s
+wait 700
+shot 02-60s
+stats powodz
+wait 900
+shot 03-105s
+cmd tp @s ~ ~-9 ~ 200 6
+wait 30
+shot 04-nisko
+quit

@@ -44,6 +44,8 @@ final class Fx {
     private static final List<P> live = new ArrayList<>();
     private static final float[] W = new float[3];
     private static int[] spots = {};
+    /** Ile dźwięków pękających bloków wolno jeszcze zagrać; odnawia się powoli, żeby nie zapchać kanałów dźwięku. */
+    private static float sounds;
 
     private static final class P {
         int type, age, life, rgb;
@@ -105,7 +107,6 @@ final class Fx {
     static void torn(Net.Torn p) {
         Minecraft mc = Minecraft.getInstance();
         if (mc.level == null || mc.player == null) return;
-        int sounds = 0;
         for (int i = 0; i < p.pos().length; i++) {
             BlockPos pos = BlockPos.of(p.pos()[i]);
             double d = Math.sqrt(pos.distToCenterSqr(mc.player.position()));
@@ -115,7 +116,10 @@ final class Fx {
             boolean leaf = s.is(BlockTags.LEAVES) || !s.blocksMotion();
             for (int k = 0; k < pieces; k++) piece(s, pos, leaf, p.cause());
             if (!leaf && d < 90 && R.nextInt(2) == 0) dust(pos.getX() + 0.5, pos.getY() + 0.5, pos.getZ() + 0.5, s.getMapColor(mc.level, pos).col, 0.9f + R.nextFloat());
-            if (d < 48 && sounds++ < 4) mc.level.playLocalSound(pos, s.getSoundType().getBreakSound(), net.minecraft.sounds.SoundSource.BLOCKS, 0.9f, 0.7f + R.nextFloat() * 0.3f, false);
+            if (d < 40 && sounds > 0) {
+                sounds--;
+                mc.level.playLocalSound(pos, s.getSoundType().getBreakSound(), net.minecraft.sounds.SoundSource.BLOCKS, 0.9f, 0.7f + R.nextFloat() * 0.3f, false);
+            }
         }
     }
 
@@ -157,6 +161,7 @@ final class Fx {
         }
         Vec3 c = mc.gameRenderer.getMainCamera().getPosition();
         sources(level, c);
+        sounds = Math.min(4, sounds + 0.7f);
         for (int i = live.size() - 1; i >= 0; i--) {
             P p = live.get(i);
             if (++p.age >= p.life || c.distanceToSqr(p.x, p.y, p.z) > 260 * 260) {

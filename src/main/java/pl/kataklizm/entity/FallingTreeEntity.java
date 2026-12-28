@@ -163,11 +163,12 @@ public class FallingTreeEntity extends Entity implements IEntityWithComplexSpawn
             server.setBlock(q, s, Block.UPDATE_ALL);
         }
         int shown = 0;
+        var damage = WorldWeather.get(server).damage;
         for (Trees.Part p : rest) {
             BlockPos q = place(p, a, hx, hz);
             boolean near = server.getBlockState(q.below()).blocksMotion() || server.getBlockState(q.below(2)).blocksMotion();
             if (near && random.nextInt(3) == 0 && free(server, q)) server.setBlock(q, p.state(), Block.UPDATE_ALL);
-            else if (shown++ < 24) server.levelEvent(2001, q, Block.getId(p.state()));
+            else if (shown++ < 24) damage.shards(q, p.state(), Net.Torn.COLLAPSE);
         }
     }
 

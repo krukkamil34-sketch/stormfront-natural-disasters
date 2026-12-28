@@ -78,6 +78,17 @@ public class DevClient {
                 mc.player.getAbilities().flying = a[1].equals("on");
                 mc.player.onUpdateAbilities();
             }
+            case "use" -> mc.gameMode.useItem(mc.player, net.minecraft.world.InteractionHand.MAIN_HAND);
+            case "close" -> mc.setScreen(null);
+            // click x y: kliknięcie w otwartym oknie, współrzędne w ułamkach okna
+            case "click" -> {
+                String[] c = a[1].split(" ");
+                double x = Double.parseDouble(c[0]) * mc.getWindow().getGuiScaledWidth(), y = Double.parseDouble(c[1]) * mc.getWindow().getGuiScaledHeight();
+                if (mc.screen != null) {
+                    mc.screen.mouseClicked(x, y, 0);
+                    mc.screen.mouseReleased(x, y, 0);
+                }
+            }
             case "distance" -> mc.options.renderDistance().set(Integer.parseInt(a[1]));
             case "shot" -> {
                 shot = a[1];
@@ -87,6 +98,7 @@ public class DevClient {
                 var server = mc.getSingleplayerServer();
                 if (server != null) DevMod.LOG.info("[TEST] {}: serwer {} ms/tick, fps {}", a.length > 1 ? a[1] : "",
                         String.format("%.2f", server.getAverageTickTimeNanos() / 1e6), mc.getFps());
+                if (server != null) DevMod.LOG.info("[TEST] {}", mc.levelRenderer.getEntityStatistics());
             }
             case "quit" -> mc.stop();
             default -> DevMod.LOG.error("[TEST] nieznane polecenie {}", a[0]);

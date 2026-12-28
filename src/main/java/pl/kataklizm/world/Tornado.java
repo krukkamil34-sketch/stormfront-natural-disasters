@@ -64,7 +64,7 @@ public final class Tornado extends Disaster {
         BlockPos.MutableBlockPos p = new BlockPos.MutableBlockPos(px, c.getHeight(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, px & 15, pz & 15), pz);
         BlockState s = c.getBlockState(p);
         boolean water = !s.getFluidState().isEmpty();
-        int rgb = water ? 0xC9D6DD : s.is(Blocks.GRASS_BLOCK) || s.is(Blocks.PODZOL) || s.is(Blocks.MYCELIUM) ? 0x7D6750 : s.getMapColor(server, p).col;
+        int rgb = water ? 0xC9D6DD : s.is(Blocks.GRASS_BLOCK) || s.is(Blocks.PODZOL) || s.is(Blocks.MYCELIUM) ? 0x7D6750 : earthy(s.getMapColor(server, p).col);
         float k = 0.12f;
         int r = 0;
         for (int sh = 16; sh >= 0; sh -= 8) {
@@ -74,6 +74,14 @@ public final class Tornado extends Disaster {
         tint = r;
         float dust = (water ? 0.55f : Materials.isTerrain(s) ? 0.8f : 1f) * (0.45f + 0.11f * level);
         b += (Math.min(1, dust) - b) * 0.1f;
+    }
+
+    /** Pył nigdy nie ma nasyconego koloru bloku: miesza się z ziemią. */
+    private static int earthy(int rgb) {
+        int r = 0;
+        float grey = ((rgb >> 16 & 255) * 0.3f + (rgb >> 8 & 255) * 0.59f + (rgb & 255) * 0.11f) * 0.55f;
+        for (int sh = 16; sh >= 0; sh -= 8) r |= Math.min(255, Math.round((rgb >> sh & 255) * 0.25f + grey * 0.35f + (0x7D6750 >> sh & 255) * 0.45f)) << sh;
+        return r;
     }
 
     /** EF4 i EF5 zdzierają darń i wierzchnią warstwę ziemi. */

@@ -1,0 +1,33 @@
+world pozar 20261227 normal spectator
+wait 40
+cmd gamerule doDaylightCycle false
+cmd gamerule sendCommandFeedback false
+cmd gamerule doMobSpawning false
+cmd time set 5000
+cmd dev open 16 minecraft:forest
+cmd kataklizm pogoda pogodnie
+hud off
+chunks 1200
+cmd kataklizm start pozar 4 30 90
+wait 200
+cmd dev cam 46 12 180 4
+wait 25
+shot 01-10s
+wait 600
+cmd dev cam 70 24 180 6
+wait 25
+shot 02-40s
+stats pozar
+wait 700
+cmd dev cam 90 30 90 10
+wait 25
+shot 03-czolo
+cmd dev cam 200 40 180 50
+wait 25
+shot 04-dym-daleko
+cmd time set 15500
+cmd dev cam 60 8 160 8
+wait 60
+shot 05-noc
+stats pozar2
+quit

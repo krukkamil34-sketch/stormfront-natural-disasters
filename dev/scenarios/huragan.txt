@@ -1,0 +1,31 @@
+world huragan 20261227 normal spectator
+wait 40
+cmd gamerule doDaylightCycle false
+cmd gamerule sendCommandFeedback false
+cmd gamerule doMobSpawning false
+cmd time set 5000
+cmd dev coast
+wait 40
+cmd tp @s ~ ~5 ~ ~ -4
+cmd kataklizm pogoda pochmurno
+hud off
+chunks 1200
+shot 00-przed
+cmd kataklizm start huragan 4 210
+wait 500
+shot 01-pasma
+wait 500
+shot 02-sciana-oka
+stats sciana
+wait 500
+cmd dev cam 6 30 0 90
+wait 25
+shot 03-oko
+cmd dev cam 30 8 90 60
+wait 25
+shot 04-oko-z-ziemi
+stats oko
+cmd dev cam 6 330 200 60
+wait 25
+shot 05-z-gory
+quit

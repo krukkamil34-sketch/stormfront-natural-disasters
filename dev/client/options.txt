@@ -13,3 +13,4 @@ guiScale:2
 narrator:0
 hideBundleTutorial:true
 soundCategory_music:0.0
+lang:pl_pl

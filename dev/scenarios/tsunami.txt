@@ -1,0 +1,39 @@
+world tsunami 20261227 normal spectator
+wait 40
+cmd gamerule doDaylightCycle false
+cmd gamerule sendCommandFeedback false
+cmd gamerule doMobSpawning false
+cmd time set 4000
+cmd dev coast
+wait 40
+cmd place structure minecraft:village_plains ~ ~ ~
+cmd tp @s ~ ~14 ~ ~ 12
+cmd kataklizm pogoda umiarkowanie
+hud off
+chunks 1200
+shot 00-przed
+cmd kataklizm start tsunami 4
+wait 200
+shot 01-wstrzas
+wait 220
+shot 02-cofniecie
+wait 100
+shot 03
+wait 60
+shot 04
+wait 40
+shot 05
+stats fala
+wait 40
+shot 06
+wait 60
+shot 07
+cmd tp @s ~ ~22 ~ ~180 28
+wait 60
+shot 08-lad
+wait 300
+shot 09-zalane
+wait 900
+shot 10-odplyw
+stats koniec
+quit

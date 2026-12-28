@@ -1,0 +1,81 @@
+world ekrany 1 flat creative
+wait 40
+cmd gamerule doDaylightCycle false
+cmd gamerule sendCommandFeedback false
+cmd gamerule doMobSpawning false
+cmd time set 4000
+cmd kill @e[type=!player]
+cmd tp @s 0 -59 0 0 10
+cmd setblock -10 -60 8 kataklizm:siren
+cmd setblock -8 -60 8 kataklizm:weather_station
+cmd setblock -6 -60 8 kataklizm:sandbag
+cmd setblock -4 -60 8 kataklizm:reinforced_concrete
+cmd setblock -2 -60 8 kataklizm:shelter_door
+cmd setblock 0 -60 8 kataklizm:asphalt
+cmd setblock 2 -60 8 kataklizm:asphalt_dash
+cmd setblock 4 -60 8 kataklizm:asphalt_line
+cmd setblock 6 -60 8 kataklizm:asphalt_zebra
+cmd setblock 8 -60 8 kataklizm:asphalt_parking
+cmd setblock 10 -60 8 kataklizm:cracked_asphalt
+cmd setblock -10 -60 12 kataklizm:sidewalk
+cmd setblock -8 -60 12 kataklizm:sidewalk_slab
+cmd setblock -6 -60 12 kataklizm:lamp_post
+cmd setblock -4 -60 12 kataklizm:street_lamp
+cmd setblock -2 -60 12 kataklizm:traffic_light
+cmd setblock 0 -60 12 kataklizm:road_sign
+cmd setblock 2 -60 12 kataklizm:sign_board
+cmd setblock 4 -60 12 kataklizm:guardrail
+cmd setblock 6 -60 12 kataklizm:concrete_barrier
+cmd setblock 8 -60 12 kataklizm:hydrant
+cmd setblock 10 -60 12 kataklizm:bin
+cmd setblock -10 -60 16 kataklizm:bench
+cmd setblock -8 -60 16 kataklizm:fuel_pump
+cmd setblock -6 -60 16 kataklizm:ac_unit
+cmd setblock -4 -60 16 kataklizm:power_pole
+cmd setblock -2 -60 16 kataklizm:power_pole_top
+cmd setblock 0 -60 16 kataklizm:rubble
+cmd setblock 2 -60 16 kataklizm:charred_log
+cmd setblock 4 -60 16 kataklizm:scorched_earth
+cmd setblock 6 -60 16 kataklizm:hail
+cmd setblock 8 -60 16 kataklizm:flame
+wait 40
+cmd tp @s 0 -57 0 0 14
+wait 20
+hud off
+shot 01-bloki
+cmd tp @s -6 -59 5 0 14
+wait 10
+shot 02-bloki-lewo
+cmd tp @s 7 -59 9 0 14
+wait 10
+shot 03-bloki-prawo
+hud on
+cmd tp @s 0 -60 -20 180 0
+cmd kataklizm start tornado 3 150 90
+wait 60
+shot 04-alarm
+cmd item replace entity @s weapon.mainhand with kataklizm:disaster_console
+wait 100
+use
+wait 20
+shot 05-konsola
+click 0.5 0.5
+wait 10
+shot 06-konsola-klik
+close
+cmd item replace entity @s weapon.mainhand with kataklizm:barometer
+wait 20
+shot 07-tablet-w-rece
+use
+wait 20
+shot 08-radar
+close
+cmd item replace entity @s weapon.mainhand with kataklizm:fire_extinguisher
+wait 20
+shot 09-gasnica
+cmd kataklizm stop
+cmd gamemode survival
+cmd kataklizm start zamiec 5
+wait 700
+shot 10-zamiec-hud
+quit

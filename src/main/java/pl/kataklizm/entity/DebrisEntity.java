@@ -114,7 +114,7 @@ public class DebrisEntity extends Entity implements IEntityWithComplexSpawn {
                 && server.getBlockState(p.below()).isFaceSturdy(server, p.below(), net.minecraft.core.Direction.UP)) {
             server.setBlock(p, left, Block.UPDATE_ALL);
         } else {
-            server.levelEvent(2001, p, Block.getId(state));
+            WorldWeather.get(server).damage.shards(p, state, Net.Torn.COLLAPSE);
             if (random.nextInt(4) == 0) spawnAtLocation(state.getBlock());
         }
     }
