@@ -1,0 +1,156 @@
+Starting a Gradle Daemon (subsequent builds will be faster)
+
+> Configure project :
+Creating Minecraft artifacts without recompilation.
+
+> Task :createMinecraftArtifacts
+Loaded 131 artifacts from /home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/build/tmp/createMinecraftArtifacts/nfrt_artifact_manifest.properties
+[1m*** Started working on [4mdownloadJson[23;0m[23;0m
+ [1m[92m✓[23;0m Completed [4mdownloadJson[23;0m in 0.01s
+[1m*** Started working on [4mdownloadClientMappings[23;0m[23;0m
+[1m*** Started working on [4mdownloadServer[23;0m[23;0m
+[1m*** Started working on [4mdownloadClient[23;0m[23;0m
+ [1m[92m✓[23;0m Completed [4mdownloadClientMappings[23;0m in 0.02s
+ [1m[92m✓[23;0m Completed [4mdownloadServer[23;0m in 0.02s
+ [1m[92m✓[23;0m Completed [4mdownloadClient[23;0m in 0.02s
+[1m*** Started working on [4mstripClient[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mstripClient[23;0m in 0.00s
+[1m*** Started working on [4mmergeMappings[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mmergeMappings[23;0m in 0.00s
+[1m*** Started working on [4mextractServer[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mextractServer[23;0m in 0.00s
+[1m*** Started working on [4mstripServer[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mstripServer[23;0m in 0.00s
+[1m*** Started working on [4mmerge[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mmerge[23;0m in 0.00s
+[1m*** Started working on [4mrename[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mrename[23;0m in 0.00s
+[1m*** Started working on [4mbinaryPatch[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mbinaryPatch[23;0m in 0.00s
+[1m*** Started working on [4mcopyUnpatchedClasses[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mcopyUnpatchedClasses[23;0m in 0.00s
+[1m*** Started working on [4mapplyDevTransforms[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mapplyDevTransforms[23;0m in 0.00s
+[1m*** Started working on [4mbinaryWithNeoForge[23;0m[23;0m
+ [1m[92m♻[23;0m Used cache of [4mbinaryWithNeoForge[23;0m in 0.00s
+Total runtime: 0.85s
+
+
+> Task :compileJava
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/client/Fx.java:116: warning: [deprecation] blocksMotion() in BlockStateBase has been deprecated
+            boolean leaf = s.is(BlockTags.LEAVES) || !s.blocksMotion();
+                                                       ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/client/Fx.java:121: warning: [deprecation] getSoundType() in BlockStateBase has been deprecated
+                mc.level.playLocalSound(pos, s.getSoundType().getBreakSound(), net.minecraft.sounds.SoundSource.BLOCKS, 0.9f, 0.7f + R.nextFloat() * 0.3f, false);
+                                              ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/client/Fx.java:141: warning: [deprecation] getParticleIcon(BlockState) in BlockModelShaper has been deprecated
+        c.sprite = mc.getBlockRenderer().getBlockModelShaper().getParticleIcon(s);
+                                                              ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/client/Fx.java:286: warning: [deprecation] getParticleIcon(BlockState) in BlockModelShaper has been deprecated
+                    p.sprite = Minecraft.getInstance().getBlockRenderer().getBlockModelShaper().getParticleIcon(Blocks.SNOW_BLOCK.defaultBlockState());
+                                                                                               ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/client/Fx.java:407: warning: [deprecation] LOCATION_BLOCKS in TextureAtlas has been deprecated
+        RenderSystem.setShaderTexture(0, TextureAtlas.LOCATION_BLOCKS);
+                                                     ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/client/ConsoleScreen.java:142: warning: [deprecation] onClick(double,double) in AbstractWidget has been deprecated
+        public void onClick(double mx, double my) {
+                    ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/client/ConsoleScreen.java:172: warning: [deprecation] onClick(double,double) in AbstractWidget has been deprecated
+        public void onClick(double mx, double my) { action.run(); }
+                    ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/client/FallingTreeRenderer.java:43: warning: [deprecation] renderSingleBlock(BlockState,PoseStack,MultiBufferSource,int,int) in BlockRenderDispatcher has been deprecated
+            blocks.renderSingleBlock(p.state(), pose, buffers, light, OverlayTexture.NO_OVERLAY);
+                  ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/client/FallingTreeRenderer.java:50: warning: [deprecation] LOCATION_BLOCKS in TextureAtlas has been deprecated
+    public ResourceLocation getTextureLocation(FallingTreeEntity e) { return TextureAtlas.LOCATION_BLOCKS; }
+                                                                                         ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/entity/FallingTreeEntity.java:74: warning: [deprecation] blocksMotion() in BlockStateBase has been deprecated
+                if (level.getBlockState(p).blocksMotion() && !level.getBlockState(p).is(BlockTags.LEAVES)) return Math.max(0.45f, a - 0.05f);
+                                          ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/entity/FallingTreeEntity.java:116: warning: [deprecation] blocksMotion() in BlockStateBase has been deprecated
+        boolean hit = tickCount > 20 && v.y < 0 && server.getBlockState(p.below()).blocksMotion();
+                                                                                  ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/entity/FallingTreeEntity.java:154: warning: [deprecation] blocksMotion() in BlockStateBase has been deprecated
+                if (crush < 14 && s.blocksMotion() && !pl.kataklizm.world.Materials.isTerrain(s) && pl.kataklizm.world.Materials.wind(s) < 60 && !s.hasBlockEntity()) {
+                                   ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/entity/FallingTreeEntity.java:169: warning: [deprecation] blocksMotion() in BlockStateBase has been deprecated
+            boolean near = server.getBlockState(q.below()).blocksMotion() || server.getBlockState(q.below(2)).blocksMotion();
+                                                          ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/entity/FallingTreeEntity.java:169: warning: [deprecation] blocksMotion() in BlockStateBase has been deprecated
+            boolean near = server.getBlockState(q.below()).blocksMotion() || server.getBlockState(q.below(2)).blocksMotion();
+                                                                                                             ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/world/WorldWeather.java:117: warning: [deprecation] getSeaLevel() in Level has been deprecated
+        t -= Math.max(0, (float) y - level.getSeaLevel()) * 0.055f;
+                                          ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/world/Damage.java:105: warning: [deprecation] blocksMotion() in BlockStateBase has been deprecated
+        if (!level.getBlockState(p.above()).blocksMotion()) return true;
+                                           ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/world/Damage.java:107: warning: [deprecation] blocksMotion() in BlockStateBase has been deprecated
+        return !level.getBlockState(p.relative(up)).blocksMotion();
+                                                   ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/world/Damage.java:116: warning: [deprecation] blocksMotion() in BlockStateBase has been deprecated
+        if (s.blocksMotion() && !s.is(BlockTags.LEAVES)) {
+             ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/world/Damage.java:145: warning: [deprecation] blocksMotion() in BlockStateBase has been deprecated
+    private static boolean carries(BlockState s) { return s.blocksMotion() && !s.is(BlockTags.LEAVES); }
+                                                           ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/world/FireSim.java:201: warning: [deprecation] blocksMotion() in BlockStateBase has been deprecated
+            boolean structure = s.blocksMotion() && !s.is(BlockTags.LEAVES);
+                                 ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/world/FloodSim.java:80: warning: [deprecation] getSeaLevel() in Level has been deprecated
+        ref = level.getSeaLevel() - 1 + 8 / 9f;
+                   ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/world/FloodSim.java:368: warning: [deprecation] blocksMotion() in BlockStateBase has been deprecated
+            if (!s.blocksMotion() || Materials.isTerrain(s)) continue;
+                  ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/client/ClientSky.java:178: warning: [deprecation] getSeaLevel() in Level has been deprecated
+        t -= Math.max(0, (float) y - level.getSeaLevel()) * 0.055f;
+                                          ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/client/DebrisRenderer.java:34: warning: [deprecation] renderSingleBlock(BlockState,PoseStack,MultiBufferSource,int,int) in BlockRenderDispatcher has been deprecated
+        Minecraft.getInstance().getBlockRenderer().renderSingleBlock(s, pose, buffers, light, OverlayTexture.NO_OVERLAY);
+                                                  ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/client/DebrisRenderer.java:39: warning: [deprecation] LOCATION_BLOCKS in TextureAtlas has been deprecated
+    public ResourceLocation getTextureLocation(DebrisEntity e) { return TextureAtlas.LOCATION_BLOCKS; }
+                                                                                    ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/entity/DebrisEntity.java:77: warning: [deprecation] getFluidHeight(TagKey<Fluid>) in Entity has been deprecated
+        if (isInWater()) v = floats() ? new Vec3(v.x, v.y + (getFluidHeight(FluidTags.WATER) > 0.6 ? 0.045 : -0.01), v.z).multiply(0.97, 0.86, 0.97) : v.add(0, -0.02, 0).multiply(0.9, 0.86, 0.9);
+                                                             ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/world/Tsunami.java:30: warning: [deprecation] getSeaLevel() in Level has been deprecated
+        y = server.getSeaLevel();
+                  ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/world/Materials.java:86: warning: [deprecation] blocksMotion() in BlockStateBase has been deprecated
+        if (hard < 0 || !s.getFluidState().isEmpty() && !s.blocksMotion()) return NEVER;
+                                                          ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/world/Materials.java:98: warning: [deprecation] getSoundType() in BlockStateBase has been deprecated
+        if (s.getSoundType() == SoundType.METAL) return 84;
+             ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/world/Materials.java:126: warning: [deprecation] blocksMotion() in BlockStateBase has been deprecated
+        if (!s.blocksMotion() || s.is(BlockTags.LEAVES) || s.is(BlockTags.FENCES) || s.is(BlockTags.FENCE_GATES) || s.is(BlockTags.ALL_SIGNS)) return false;
+              ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/world/Hurricane.java:26: warning: [deprecation] getSeaLevel() in Level has been deprecated
+        y = server.getSeaLevel();
+                  ^
+/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/src/main/java/pl/kataklizm/content/ShapeBlock.java:53: warning: [deprecation] rotate(Rotation) in BlockStateBase has been deprecated
+    protected BlockState mirror(BlockState s, Mirror m) { return s.rotate(m.getRotation(s.getValue(FACING))); }
+                                                                  ^
+32 warnings
+
+> Task :generateModMetadata
+> Task :processResources
+> Task :classes
+> Task :jarJar NO-SOURCE
+> Task :jar
+> Task :assemble
+> Task :compileTestJava NO-SOURCE
+> Task :processTestResources NO-SOURCE
+> Task :testClasses UP-TO-DATE
+> Task :test NO-SOURCE
+> Task :check UP-TO-DATE
+> Task :build
+> Task :compileDevJava
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1798480901919.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 13s
+6 actionable tasks: 6 executed

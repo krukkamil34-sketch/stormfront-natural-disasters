@@ -1,0 +1,176 @@
+[28Dec2026 18:02:58.585] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeclientdev, --version, 21.1.268, --assetIndex, 17, --assetsDir, /home/runner/.gradle/caches/neoformruntime/assets, --gameDir, ., --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoForgeVersion, 21.1.268, --fml.neoFormVersion, 20240808.144430, --width, 1280, --height, 720]
+[28Dec2026 18:02:58.588] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 21.0.13.1+2-LTS
+[28Dec2026 18:02:58.589] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.13.1 by Eclipse Adoptium; OS Linux arch amd64 version 7.0.0-1024-azure
+[28Dec2026 18:02:58.659] [main/WARN] [net.neoforged.fml.loading.FMLConfig/CORE]: Configuration file /home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/run/client-test/config/fml.toml is not correct. Correcting
+[28Dec2026 18:02:58.661] [main/WARN] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [disableConfigWatcher] was corrected from null to false
+[28Dec2026 18:02:58.661] [main/WARN] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [maxThreads] was corrected from null to -1
+[28Dec2026 18:02:58.661] [main/WARN] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [defaultConfigPath] was corrected from null to defaultconfigs
+[28Dec2026 18:02:58.661] [main/WARN] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [disableOptimizedDFU] was corrected from null to true
+[28Dec2026 18:02:58.662] [main/WARN] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowProvider] was corrected from null to fmlearlywindow
+[28Dec2026 18:02:58.662] [main/WARN] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowWidth] was corrected from null to 854
+[28Dec2026 18:02:58.662] [main/WARN] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowHeight] was corrected from null to 480
+[28Dec2026 18:02:58.662] [main/WARN] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowFBScale] was corrected from null to 1
+[28Dec2026 18:02:58.663] [main/WARN] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowMaximized] was corrected from null to false
+[28Dec2026 18:02:58.663] [main/WARN] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowSkipGLVersions] was corrected from null to []
+[28Dec2026 18:02:58.663] [main/WARN] [net.neoforged.fml.loading.FMLConfig/CORE]: Incorrect key [earlyWindowSquir] was corrected from null to false
+[28Dec2026 18:02:58.685] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because splash screen is disabled
+[28Dec2026 18:02:58.715] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/26d01f0567ab46e9ca0d2ed89d0ecc11aadbd433/sponge-mixin-0.16.4+mixin.0.8.7.jar%23126!/ Service=ModLauncher Env=CLIENT
+[28Dec2026 18:02:58.720] [main/WARN] [net.neoforged.fml.loading.FMLConfig/CORE]: Configuration file /home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/run/client-test/config/fml.toml is not correct. Correcting
+[28Dec2026 18:02:58.899] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[28Dec2026 18:02:58.900] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Kataklizm 2.0.0-alpha1 (kataklizm)
+		Kataklizm: testy 1.0.0 (kataklizmdev)
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.268 (neoforge)
+[28Dec2026 18:02:59.314] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
+[28Dec2026 18:02:59.344] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclientdev' with arguments [--version, 21.1.268, --gameDir, ., --assetsDir, /home/runner/.gradle/caches/neoformruntime/assets, --assetIndex, 17, --width, 1280, --height, 720]
+[28Dec2026 18:03:00.581] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 229 Datafixer optimizations took 250 milliseconds
+[28Dec2026 18:03:00.874] [pool-6-thread-1/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[28Dec2026 18:03:04.414] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[28Dec2026 18:03:04.415] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[28Dec2026 18:03:04.418] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[28Dec2026 18:03:04.419] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[28Dec2026 18:03:04.420] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[28Dec2026 18:03:04.585] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/build/moddev/artifacts/neoforge-21.1.268.jar%23178!/assets/.mcassetsroot' uses unexpected schema
+[28Dec2026 18:03:04.585] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/home/runner/work/stormfront-natural-disasters/stormfront-natural-disasters/build/moddev/artifacts/neoforge-21.1.268.jar%23178!/data/.mcassetsroot' uses unexpected schema
+[28Dec2026 18:03:04.603] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[28Dec2026 18:03:04.615] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Dev
+[28Dec2026 18:03:04.709] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.3+5
+[28Dec2026 18:03:06.574] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.268, for MC 1.21.1
+[28Dec2026 18:03:07.129] [Render thread/INFO] [net.neoforged.neoforge.gametest.GameTestHooks/]: Enabled Gametest Namespaces: []
+[28Dec2026 18:03:07.490] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources, mod/kataklizm, mod/neoforge, mod/kataklizmdev
+[28Dec2026 18:03:07.502] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: Global NeoForge version check system disabled, no further processing.
+[28Dec2026 18:03:07.608] [Worker-Main-3/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.1.05.hex, loading
+[28Dec2026 18:03:08.024] [Worker-Main-3/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_jp_patch-15.1.05.hex, loading
+[28Dec2026 18:03:09.271] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
+[28Dec2026 18:03:09.272] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[28Dec2026 18:03:09.296] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device No Output
+[28Dec2026 18:03:09.299] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
+[28Dec2026 18:03:09.427] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x4 minecraft:textures/atlas/blocks.png-atlas
+[28Dec2026 18:03:09.438] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
+[28Dec2026 18:03:09.439] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[28Dec2026 18:03:09.440] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[28Dec2026 18:03:09.441] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[28Dec2026 18:03:09.445] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[28Dec2026 18:03:09.445] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
+[28Dec2026 18:03:09.445] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[28Dec2026 18:03:09.446] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[28Dec2026 18:03:09.493] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+[28Dec2026 18:03:09.495] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+[28Dec2026 18:03:09.495] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x128x0 minecraft:textures/atlas/mob_effects.png-atlas
+[28Dec2026 18:03:09.495] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[28Dec2026 18:03:09.496] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x0 minecraft:textures/atlas/gui.png-atlas
+[28Dec2026 18:03:09.551] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[28Dec2026 18:03:09.775] [Render thread/INFO] [com.mojang.blaze3d.platform.GlDebug/]: OpenGL debug message: id=1, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='0:36(45): warning: `detail' used uninitialized'
+[28Dec2026 18:03:09.776] [Render thread/INFO] [com.mojang.blaze3d.platform.GlDebug/]: OpenGL debug message: id=2, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='0:36(93): warning: `detail' used uninitialized'
+[28Dec2026 18:03:09.776] [Render thread/INFO] [com.mojang.blaze3d.platform.GlDebug/]: OpenGL debug message: id=3, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='0:36(140): warning: `detail' used uninitialized'
+[28Dec2026 18:03:09.776] [Render thread/INFO] [com.mojang.blaze3d.platform.GlDebug/]: OpenGL debug message: id=4, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='0:42(54): warning: `detail' used uninitialized'
+[28Dec2026 18:03:09.776] [Render thread/INFO] [com.mojang.blaze3d.platform.GlDebug/]: OpenGL debug message: id=5, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='0:42(107): warning: `detail' used uninitialized'
+[28Dec2026 18:03:09.776] [Render thread/INFO] [com.mojang.blaze3d.platform.GlDebug/]: OpenGL debug message: id=6, source=SHADER COMPILER, type=OTHER, severity=HIGH, message='0:42(137): warning: `detail' used uninitialized'
+[28Dec2026 18:03:09.807] [Render thread/INFO] [net.neoforged.neoforge.client.entity.animation.json.AnimationLoader/]: Loaded 0 entity animations
+[28Dec2026 18:03:11.956] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > world tornado 20261227 normal spectator
+[28Dec2026 18:03:12.801] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 1306 recipes
+[28Dec2026 18:03:12.922] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 1399 advancements
+[28Dec2026 18:03:13.296] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.21.1
+[28Dec2026 18:03:13.296] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[28Dec2026 18:03:18.496] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[28Dec2026 18:03:18.628] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Przygotowywanie strefy odrodzenia: 2%
+[28Dec2026 18:03:19.290] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Przygotowywanie strefy odrodzenia: 2%
+[28Dec2026 18:03:19.658] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Przygotowywanie strefy odrodzenia: 2%
+[28Dec2026 18:03:20.205] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Przygotowywanie strefy odrodzenia: 18%
+[28Dec2026 18:03:20.675] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Przygotowywanie strefy odrodzenia: 18%
+[28Dec2026 18:03:21.226] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Przygotowywanie strefy odrodzenia: 48%
+[28Dec2026 18:03:21.824] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Przygotowywanie strefy odrodzenia: 51%
+[28Dec2026 18:03:22.147] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Przygotowywanie strefy odrodzenia: 51%
+[28Dec2026 18:03:22.420] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[28Dec2026 18:03:22.493] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 8, from 0
+[28Dec2026 18:03:22.841] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 4213 ms
+[28Dec2026 18:03:23.368] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Dev[local:E:58dda3de] logged in with entity id 4 at (45.5, 76.0, -68.5)
+[28Dec2026 18:03:23.566] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Gracz Dev dołączył do gry
+[28Dec2026 18:03:24.146] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 2 advancements
+[28Dec2026 18:03:24.297] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > wait 40
+[28Dec2026 18:03:26.807] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > cmd gamerule doDaylightCycle false
+[28Dec2026 18:03:26.812] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > cmd gamerule sendCommandFeedback false
+[28Dec2026 18:03:26.814] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > cmd gamerule doMobSpawning false
+[28Dec2026 18:03:26.838] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Zasada gry doDaylightCycle jest teraz ustawiona na: false]
+[28Dec2026 18:03:26.850] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Zasada gry sendCommandFeedback jest teraz ustawiona na: false]
+[28Dec2026 18:03:26.850] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Zasada gry doMobSpawning jest teraz ustawiona na: false]
+[28Dec2026 18:03:26.954] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Zasada gry doDaylightCycle jest teraz ustawiona na: false
+[28Dec2026 18:03:26.959] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > cmd time set 4000
+[28Dec2026 18:03:26.963] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Ustawiono czas na 4000]
+[28Dec2026 18:03:26.964] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > cmd dev open 12 minecraft:plains
+[28Dec2026 18:03:26.967] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > cmd kataklizm pogoda umiarkowanie
+[28Dec2026 18:03:27.133] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > wait 40
+[28Dec2026 18:03:29.194] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > cmd place structure minecraft:village_plains ~ ~ ~
+[28Dec2026 18:03:29.198] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > hud off
+[28Dec2026 18:03:29.200] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > chunks 1200
+[28Dec2026 18:03:30.728] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > stats teren
+[28Dec2026 18:03:30.729] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] teren: serwer 9.31 ms/tick, fps 10
+[28Dec2026 18:03:30.731] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] E: 0/10, B: 0, SD: 8
+[28Dec2026 18:03:30.854] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > cmd kataklizm start tornado 4 130 0
+[28Dec2026 18:03:30.857] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > wait 240
+[28Dec2026 18:03:31.211] [Server thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] teren minecraft:plains (roznica 10) przy 486 76 -1450
+[28Dec2026 18:03:31.212] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 4241ms or 84 ticks behind
+[28Dec2026 18:03:31.222] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Zachmurzenie umiarkowane]
+[28Dec2026 18:03:31.882] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Przywołano: Tornado, stopień 4]
+[28Dec2026 18:03:31.930] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] To położenie nie zostało załadowane
+[28Dec2026 18:03:43.199] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > cmd dev cam 210 14 60 60
+[28Dec2026 18:03:43.203] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > wait 25
+[28Dec2026 18:03:44.228] [Server thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] tornado sila 4 moc 0.53 wiek 239 przy 501 76 -1357, kamera 683 77 -1462
+[28Dec2026 18:03:44.550] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > shot 01-tworzenie
+[28Dec2026 18:03:45.076] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] zrzut 01-tworzenie
+[28Dec2026 18:03:45.086] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > wait 200
+[28Dec2026 18:03:55.100] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > cmd dev cam 170 5 75 48
+[28Dec2026 18:03:55.107] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > wait 30
+[28Dec2026 18:03:55.107] [Server thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] tornado sila 4 moc 1.00 wiek 477 przy 495 76 -1398, kamera 659 68 -1442
+[28Dec2026 18:03:56.804] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > shot 02-lej-daleko
+[28Dec2026 18:03:57.649] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] zrzut 02-lej-daleko
+[28Dec2026 18:03:57.659] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > wait 60
+[28Dec2026 18:04:00.352] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > cmd dev cam 80 4 80 30
+[28Dec2026 18:04:00.356] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > wait 30
+[28Dec2026 18:04:00.650] [Server thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] tornado sila 4 moc 1.00 wiek 579 przy 483 76 -1411, kamera 562 84 -1425
+[28Dec2026 18:04:02.061] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > shot 03-lej-blisko
+[28Dec2026 18:04:02.866] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] zrzut 03-lej-blisko
+[28Dec2026 18:04:02.873] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > stats lej
+[28Dec2026 18:04:02.874] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] lej: serwer 31.14 ms/tick, fps 4
+[28Dec2026 18:04:02.875] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] E: 1/108, B: 0, SD: 8
+[28Dec2026 18:04:02.878] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > wait 60
+[28Dec2026 18:04:05.826] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > cmd dev cam 60 22 100 12
+[28Dec2026 18:04:05.834] [Server thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] tornado sila 4 moc 1.00 wiek 692 przy 465 70 -1420, kamera 524 102 -1409
+[28Dec2026 18:04:05.834] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > wait 25
+[28Dec2026 18:04:07.194] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > shot 04-podstawa
+[28Dec2026 18:04:08.161] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] zrzut 04-podstawa
+[28Dec2026 18:04:08.183] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > wait 60
+[28Dec2026 18:04:10.967] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > cmd dev cam 120 40 180 10
+[28Dec2026 18:04:10.971] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > wait 25
+[28Dec2026 18:04:10.980] [Server thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] tornado sila 4 moc 1.00 wiek 795 przy 448 71 -1426, kamera 448 111 -1306
+[28Dec2026 18:04:12.260] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > shot 05-wioska-z-gory
+[28Dec2026 18:04:12.782] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] zrzut 05-wioska-z-gory
+[28Dec2026 18:04:12.788] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > wait 200
+[28Dec2026 18:04:22.705] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > cmd dev cam 120 40 180 10
+[28Dec2026 18:04:22.706] [Server thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] tornado sila 4 moc 1.00 wiek 1029 przy 425 77 -1460, kamera 425 114 -1340
+[28Dec2026 18:04:22.707] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > wait 25
+[28Dec2026 18:04:24.157] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > shot 06-wioska-po
+[28Dec2026 18:04:24.793] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] zrzut 06-wioska-po
+[28Dec2026 18:04:24.812] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > stats lej2
+[28Dec2026 18:04:24.812] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] lej2: serwer 17.03 ms/tick, fps 4
+[28Dec2026 18:04:24.812] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] E: 0/42, B: 0, SD: 8
+[28Dec2026 18:04:24.817] [Render thread/INFO] [pl.kataklizm.dev.DevMod/]: [TEST] > quit
+[28Dec2026 18:04:25.016] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!
+[28Dec2026 18:04:25.026] [Sound engine/ERROR] [com.mojang.blaze3d.audio.OpenAlUtil/]: Stop: Invalid name parameter.
+[28Dec2026 18:04:25.042] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Dev lost connection: Rozłączono
+[28Dec2026 18:04:25.047] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Gracz Dev opuścił grę
+[28Dec2026 18:04:25.103] [Server thread/INFO] [net.minecraft.server.network.ServerCommonPacketListenerImpl/]: Stopping singleplayer server as player logged out
+[28Dec2026 18:04:25.127] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[28Dec2026 18:04:25.139] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[28Dec2026 18:04:25.139] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[28Dec2026 18:04:26.438] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[tornado]'/minecraft:overworld
+[28Dec2026 18:04:27.356] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[tornado]'/minecraft:the_end
+[28Dec2026 18:04:27.360] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[tornado]'/minecraft:the_nether
+[28Dec2026 18:04:27.367] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (tornado): All chunks are saved
+[28Dec2026 18:04:27.367] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[28Dec2026 18:04:27.367] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[28Dec2026 18:04:27.367] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
