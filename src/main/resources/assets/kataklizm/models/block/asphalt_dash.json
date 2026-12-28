@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "top": "kataklizm:block/asphalt_dash",
+  "side": "kataklizm:block/asphalt",
+  "bottom": "kataklizm:block/asphalt"
+ }
+}

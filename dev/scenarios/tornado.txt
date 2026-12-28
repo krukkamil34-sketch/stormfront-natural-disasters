@@ -1,0 +1,29 @@
+world tornado 20261227 normal creative
+wait 40
+cmd gamerule doDaylightCycle false
+cmd gamerule sendCommandFeedback false
+cmd time set 3500
+cmd dev biome minecraft:plains
+fly on
+cmd tp @s ~ ~9 ~ 0 -8
+cmd kataklizm pogoda umiarkowanie
+chunks 1200
+shot 00-chmury
+stats teren
+cmd kataklizm start tornado 4 150 0
+wait 60
+shot 01-alarm
+hud off
+wait 420
+cmd tp @s ~ ~ ~ 0 -14
+wait 10
+shot 02-lej-24s
+stats tornado
+wait 200
+shot 03-lej-34s
+wait 200
+shot 04-lej-44s
+wait 160
+shot 05-lej-52s
+stats tornado2
+quit

@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "kataklizm:block/power_pole_top"
+  },
+  "facing=east": {
+   "model": "kataklizm:block/power_pole_top",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "kataklizm:block/power_pole_top",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "kataklizm:block/power_pole_top",
+   "y": 270
+  }
+ }
+}

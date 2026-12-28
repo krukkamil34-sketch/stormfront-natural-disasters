@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "LSL",
+  "SSS",
+  "LSL"
+ ],
+ "key": {
+  "L": {
+   "item": "minecraft:string"
+  },
+  "S": {
+   "tag": "minecraft:sand"
+  }
+ },
+ "result": {
+  "id": "kataklizm:sandbag",
+  "count": 6
+ }
+}

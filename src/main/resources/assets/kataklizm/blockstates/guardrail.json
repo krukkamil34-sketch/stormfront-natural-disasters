@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "kataklizm:block/guardrail"
+  },
+  "facing=east": {
+   "model": "kataklizm:block/guardrail",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "kataklizm:block/guardrail",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "kataklizm:block/guardrail",
+   "y": 270
+  }
+ }
+}

@@ -1,0 +1,229 @@
+{
+ "wind": {
+  "subtitle": "subtitles.kataklizm.wind",
+  "sounds": [
+   {
+    "name": "kataklizm:wind"
+   }
+  ]
+ },
+ "howl": {
+  "subtitle": "subtitles.kataklizm.howl",
+  "sounds": [
+   {
+    "name": "kataklizm:howl"
+   }
+  ]
+ },
+ "tornado": {
+  "subtitle": "subtitles.kataklizm.tornado",
+  "sounds": [
+   {
+    "name": "kataklizm:tornado"
+   }
+  ]
+ },
+ "fire_roar": {
+  "subtitle": "subtitles.kataklizm.fire_roar",
+  "sounds": [
+   {
+    "name": "kataklizm:fire_roar"
+   }
+  ]
+ },
+ "water_roar": {
+  "subtitle": "subtitles.kataklizm.water_roar",
+  "sounds": [
+   {
+    "name": "kataklizm:water_roar"
+   }
+  ]
+ },
+ "downpour": {
+  "subtitle": "subtitles.kataklizm.downpour",
+  "sounds": [
+   {
+    "name": "kataklizm:downpour"
+   }
+  ]
+ },
+ "hail": {
+  "subtitle": "subtitles.kataklizm.hail",
+  "sounds": [
+   {
+    "name": "kataklizm:hail"
+   }
+  ]
+ },
+ "quake": {
+  "subtitle": "subtitles.kataklizm.quake",
+  "sounds": [
+   {
+    "name": "kataklizm:quake"
+   }
+  ]
+ },
+ "engine": {
+  "subtitle": "subtitles.kataklizm.engine",
+  "sounds": [
+   {
+    "name": "kataklizm:engine"
+   }
+  ]
+ },
+ "engine_diesel": {
+  "subtitle": "subtitles.kataklizm.engine_diesel",
+  "sounds": [
+   {
+    "name": "kataklizm:engine_diesel"
+   }
+  ]
+ },
+ "siren": {
+  "subtitle": "subtitles.kataklizm.siren",
+  "sounds": [
+   {
+    "name": "kataklizm:siren",
+    "attenuation_distance": 128
+   }
+  ]
+ },
+ "tree_crack": {
+  "subtitle": "subtitles.kataklizm.tree_crack",
+  "sounds": [
+   {
+    "name": "kataklizm:tree_crack1",
+    "attenuation_distance": 40
+   },
+   {
+    "name": "kataklizm:tree_crack2",
+    "attenuation_distance": 40
+   }
+  ]
+ },
+ "tree_crash": {
+  "subtitle": "subtitles.kataklizm.tree_crash",
+  "sounds": [
+   {
+    "name": "kataklizm:tree_crash1",
+    "attenuation_distance": 40
+   },
+   {
+    "name": "kataklizm:tree_crash2",
+    "attenuation_distance": 40
+   }
+  ]
+ },
+ "collapse": {
+  "subtitle": "subtitles.kataklizm.collapse",
+  "sounds": [
+   {
+    "name": "kataklizm:collapse1",
+    "attenuation_distance": 64
+   },
+   {
+    "name": "kataklizm:collapse2",
+    "attenuation_distance": 64
+   }
+  ]
+ },
+ "thunder_far": {
+  "subtitle": "subtitles.kataklizm.thunder_far",
+  "sounds": [
+   {
+    "name": "kataklizm:thunder_far1"
+   },
+   {
+    "name": "kataklizm:thunder_far2"
+   }
+  ]
+ },
+ "alert": {
+  "subtitle": "subtitles.kataklizm.alert",
+  "sounds": [
+   {
+    "name": "kataklizm:alert"
+   }
+  ]
+ },
+ "horn": {
+  "subtitle": "subtitles.kataklizm.horn",
+  "sounds": [
+   {
+    "name": "kataklizm:horn",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "police": {
+  "subtitle": "subtitles.kataklizm.police",
+  "sounds": [
+   {
+    "name": "kataklizm:police",
+    "attenuation_distance": 80
+   }
+  ]
+ },
+ "ambulance": {
+  "subtitle": "subtitles.kataklizm.ambulance",
+  "sounds": [
+   {
+    "name": "kataklizm:ambulance",
+    "attenuation_distance": 80
+   }
+  ]
+ },
+ "crash": {
+  "subtitle": "subtitles.kataklizm.crash",
+  "sounds": [
+   {
+    "name": "kataklizm:crash1",
+    "attenuation_distance": 48
+   },
+   {
+    "name": "kataklizm:crash2",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "skid": {
+  "subtitle": "subtitles.kataklizm.skid",
+  "sounds": [
+   {
+    "name": "kataklizm:skid"
+   }
+  ]
+ },
+ "car_door": {
+  "subtitle": "subtitles.kataklizm.car_door",
+  "sounds": [
+   {
+    "name": "kataklizm:car_door"
+   }
+  ]
+ },
+ "starter": {
+  "subtitle": "subtitles.kataklizm.starter",
+  "sounds": [
+   {
+    "name": "kataklizm:starter"
+   }
+  ]
+ },
+ "spark": {
+  "subtitle": "subtitles.kataklizm.spark",
+  "sounds": [
+   {
+    "name": "kataklizm:spark"
+   }
+  ]
+ },
+ "spray": {
+  "subtitle": "subtitles.kataklizm.spray",
+  "sounds": [
+   {
+    "name": "kataklizm:spray"
+   }
+  ]
+ }
+}

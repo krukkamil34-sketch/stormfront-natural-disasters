@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "CLC",
+  " L "
+ ],
+ "key": {
+  "L": {
+   "tag": "minecraft:logs"
+  },
+  "C": {
+   "item": "minecraft:copper_ingot"
+  }
+ },
+ "result": {
+  "id": "kataklizm:power_pole_top",
+  "count": 2
+ }
+}

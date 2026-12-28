@@ -1,0 +1,22 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "kataklizm:block/hail",
+    "y": 0
+   },
+   {
+    "model": "kataklizm:block/hail",
+    "y": 90
+   },
+   {
+    "model": "kataklizm:block/hail",
+    "y": 180
+   },
+   {
+    "model": "kataklizm:block/hail",
+    "y": 270
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "kataklizm:block/fuel_pump"
+  },
+  "facing=east": {
+   "model": "kataklizm:block/fuel_pump",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "kataklizm:block/fuel_pump",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "kataklizm:block/fuel_pump",
+   "y": 270
+  }
+ }
+}

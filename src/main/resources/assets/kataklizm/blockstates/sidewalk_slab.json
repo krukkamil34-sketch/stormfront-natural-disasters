@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "kataklizm:block/sidewalk_slab"
+  },
+  "type=top": {
+   "model": "kataklizm:block/sidewalk_slab_top"
+  },
+  "type=double": {
+   "model": "kataklizm:block/sidewalk"
+  }
+ }
+}

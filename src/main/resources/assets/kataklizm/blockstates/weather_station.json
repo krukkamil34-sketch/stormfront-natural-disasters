@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "kataklizm:block/weather_station"
+  },
+  "facing=east": {
+   "model": "kataklizm:block/weather_station",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "kataklizm:block/weather_station",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "kataklizm:block/weather_station",
+   "y": 270
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "variants": {
+  "facing=north,phase=0": {
+   "model": "kataklizm:block/traffic_light_0"
+  },
+  "facing=north,phase=1": {
+   "model": "kataklizm:block/traffic_light_1"
+  },
+  "facing=north,phase=2": {
+   "model": "kataklizm:block/traffic_light_2"
+  },
+  "facing=north,phase=3": {
+   "model": "kataklizm:block/traffic_light_3"
+  },
+  "facing=east,phase=0": {
+   "model": "kataklizm:block/traffic_light_0",
+   "y": 90
+  },
+  "facing=east,phase=1": {
+   "model": "kataklizm:block/traffic_light_1",
+   "y": 90
+  },
+  "facing=east,phase=2": {
+   "model": "kataklizm:block/traffic_light_2",
+   "y": 90
+  },
+  "facing=east,phase=3": {
+   "model": "kataklizm:block/traffic_light_3",
+   "y": 90
+  },
+  "facing=south,phase=0": {
+   "model": "kataklizm:block/traffic_light_0",
+   "y": 180
+  },
+  "facing=south,phase=1": {
+   "model": "kataklizm:block/traffic_light_1",
+   "y": 180
+  },
+  "facing=south,phase=2": {
+   "model": "kataklizm:block/traffic_light_2",
+   "y": 180
+  },
+  "facing=south,phase=3": {
+   "model": "kataklizm:block/traffic_light_3",
+   "y": 180
+  },
+  "facing=west,phase=0": {
+   "model": "kataklizm:block/traffic_light_0",
+   "y": 270
+  },
+  "facing=west,phase=1": {
+   "model": "kataklizm:block/traffic_light_1",
+   "y": 270
+  },
+  "facing=west,phase=2": {
+   "model": "kataklizm:block/traffic_light_2",
+   "y": 270
+  },
+  "facing=west,phase=3": {
+   "model": "kataklizm:block/traffic_light_3",
+   "y": 270
+  }
+ }
+}

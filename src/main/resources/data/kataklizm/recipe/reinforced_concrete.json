@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "CIC",
+  "ICI",
+  "CIC"
+ ],
+ "key": {
+  "C": {
+   "item": "minecraft:light_gray_concrete"
+  },
+  "I": {
+   "item": "minecraft:iron_ingot"
+  }
+ },
+ "result": {
+  "id": "kataklizm:reinforced_concrete",
+  "count": 8
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "kataklizm:block/bench"
+  },
+  "facing=east": {
+   "model": "kataklizm:block/bench",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "kataklizm:block/bench",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "kataklizm:block/bench",
+   "y": 270
+  }
+ }
+}

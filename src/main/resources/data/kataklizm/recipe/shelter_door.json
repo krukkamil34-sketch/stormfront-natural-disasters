@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "RR",
+  "II",
+  "RR"
+ ],
+ "key": {
+  "R": {
+   "item": "kataklizm:reinforced_concrete"
+  },
+  "I": {
+   "item": "minecraft:iron_ingot"
+  }
+ },
+ "result": {
+  "id": "kataklizm:shelter_door",
+  "count": 2
+ }
+}

@@ -1,0 +1,282 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "kataklizm:block/metal_dark",
+  "metal_dark": "kataklizm:block/metal_dark",
+  "lamp_off": "kataklizm:block/lamp_off"
+ },
+ "elements": [
+  {
+   "from": [
+    6.5,
+    0,
+    6.5
+   ],
+   "to": [
+    9.5,
+    12,
+    9.5
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      3.0,
+      12
+     ],
+     "texture": "#metal_dark"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      3.0,
+      12
+     ],
+     "texture": "#metal_dark"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      3.0,
+      12
+     ],
+     "texture": "#metal_dark"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      3.0,
+      12
+     ],
+     "texture": "#metal_dark"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      3.0,
+      3.0
+     ],
+     "texture": "#metal_dark"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      3.0,
+      3.0
+     ],
+     "texture": "#metal_dark"
+    }
+   }
+  },
+  {
+   "from": [
+    7,
+    12,
+    -6
+   ],
+   "to": [
+    9,
+    13.5,
+    9.5
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      2,
+      1.5
+     ],
+     "texture": "#metal_dark"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      2,
+      1.5
+     ],
+     "texture": "#metal_dark"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      15.5,
+      1.5
+     ],
+     "texture": "#metal_dark"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      15.5,
+      1.5
+     ],
+     "texture": "#metal_dark"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      2,
+      15.5
+     ],
+     "texture": "#metal_dark"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      2,
+      15.5
+     ],
+     "texture": "#metal_dark"
+    }
+   }
+  },
+  {
+   "from": [
+    5.2,
+    11.6,
+    -8
+   ],
+   "to": [
+    10.8,
+    13.6,
+    1
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      5.6000000000000005,
+      2.0
+     ],
+     "texture": "#metal_dark"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      5.6000000000000005,
+      2.0
+     ],
+     "texture": "#metal_dark"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      9,
+      2.0
+     ],
+     "texture": "#metal_dark"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      9,
+      2.0
+     ],
+     "texture": "#metal_dark"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      5.6000000000000005,
+      9
+     ],
+     "texture": "#metal_dark"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      5.6000000000000005,
+      9
+     ],
+     "texture": "#metal_dark"
+    }
+   }
+  },
+  {
+   "from": [
+    5.8,
+    11.1,
+    -7.2
+   ],
+   "to": [
+    10.2,
+    11.7,
+    0.2
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      4.3999999999999995,
+      1
+     ],
+     "texture": "#lamp_off"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      4.3999999999999995,
+      1
+     ],
+     "texture": "#lamp_off"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      7.4,
+      1
+     ],
+     "texture": "#lamp_off"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      7.4,
+      1
+     ],
+     "texture": "#lamp_off"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      4.3999999999999995,
+      7.4
+     ],
+     "texture": "#lamp_off"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      4.3999999999999995,
+      7.4
+     ],
+     "texture": "#lamp_off"
+    }
+   }
+  }
+ ]
+}

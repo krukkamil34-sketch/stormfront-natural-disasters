@@ -1,0 +1,11 @@
+{
+ "variants": {
+  "axis=z": {
+   "model": "kataklizm:block/asphalt_dash"
+  },
+  "axis=x": {
+   "model": "kataklizm:block/asphalt_dash",
+   "y": 90
+  }
+ }
+}

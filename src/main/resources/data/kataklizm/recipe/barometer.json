@@ -1,20 +1,27 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "pattern": [
-    " C ",
-    "CRC",
-    " C "
-  ],
-  "key": {
-    "C": {
-      "item": "minecraft:copper_ingot"
-    },
-    "R": {
-      "item": "minecraft:redstone"
-    }
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "CCC",
+  "CGC",
+  "RIR"
+ ],
+ "key": {
+  "C": {
+   "item": "minecraft:copper_ingot"
   },
-  "result": {
-    "id": "kataklizm:barometer",
-    "count": 1
+  "G": {
+   "tag": "c:glass_blocks"
+  },
+  "R": {
+   "item": "minecraft:redstone"
+  },
+  "I": {
+   "item": "minecraft:iron_ingot"
   }
+ },
+ "result": {
+  "id": "kataklizm:barometer",
+  "count": 1
+ }
 }

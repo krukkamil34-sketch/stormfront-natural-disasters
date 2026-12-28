@@ -1,0 +1,213 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "kataklizm:block/reinforced_concrete",
+  "reinforced_concrete": "kataklizm:block/reinforced_concrete"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    3
+   ],
+   "to": [
+    16,
+    3,
+    13
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      3
+     ],
+     "texture": "#reinforced_concrete"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      3
+     ],
+     "texture": "#reinforced_concrete"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      10,
+      3
+     ],
+     "texture": "#reinforced_concrete"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      10,
+      3
+     ],
+     "texture": "#reinforced_concrete"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      10
+     ],
+     "texture": "#reinforced_concrete"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      10
+     ],
+     "texture": "#reinforced_concrete"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    3,
+    4.5
+   ],
+   "to": [
+    16,
+    6,
+    11.5
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      3
+     ],
+     "texture": "#reinforced_concrete"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      3
+     ],
+     "texture": "#reinforced_concrete"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      7.0,
+      3
+     ],
+     "texture": "#reinforced_concrete"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      7.0,
+      3
+     ],
+     "texture": "#reinforced_concrete"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      7.0
+     ],
+     "texture": "#reinforced_concrete"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      7.0
+     ],
+     "texture": "#reinforced_concrete"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    6,
+    6
+   ],
+   "to": [
+    16,
+    14,
+    10
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      8
+     ],
+     "texture": "#reinforced_concrete"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      8
+     ],
+     "texture": "#reinforced_concrete"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      4,
+      8
+     ],
+     "texture": "#reinforced_concrete"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      4,
+      8
+     ],
+     "texture": "#reinforced_concrete"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      4
+     ],
+     "texture": "#reinforced_concrete"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      4
+     ],
+     "texture": "#reinforced_concrete"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "pl.kataklizm.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8.5",
+  "mixins": ["LevelMixin", "FloatingMixin"],
+  "client": ["RainLevelMixin", "LevelRendererMixin"],
+  "injectors": {"defaultRequire": 1}
+}

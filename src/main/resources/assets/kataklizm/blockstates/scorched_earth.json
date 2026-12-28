@@ -1,7 +1,7 @@
 {
-  "variants": {
-    "": {
-      "model": "kataklizm:block/scorched_earth"
-    }
+ "variants": {
+  "": {
+   "model": "kataklizm:block/scorched_earth"
   }
+ }
 }

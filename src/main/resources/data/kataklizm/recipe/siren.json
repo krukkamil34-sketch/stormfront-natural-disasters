@@ -1,23 +1,27 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "pattern": [
-    "III",
-    "INI",
-    "IRI"
-  ],
-  "key": {
-    "I": {
-      "item": "minecraft:iron_ingot"
-    },
-    "N": {
-      "item": "minecraft:note_block"
-    },
-    "R": {
-      "item": "minecraft:redstone"
-    }
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "ICI",
+  "INI",
+  "IRI"
+ ],
+ "key": {
+  "I": {
+   "item": "minecraft:iron_ingot"
   },
-  "result": {
-    "id": "kataklizm:siren",
-    "count": 1
+  "C": {
+   "item": "minecraft:copper_ingot"
+  },
+  "N": {
+   "item": "minecraft:note_block"
+  },
+  "R": {
+   "item": "minecraft:redstone"
   }
+ },
+ "result": {
+  "id": "kataklizm:siren",
+  "count": 1
+ }
 }

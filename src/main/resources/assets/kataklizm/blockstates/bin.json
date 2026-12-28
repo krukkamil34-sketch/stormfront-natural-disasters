@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "kataklizm:block/bin"
+  },
+  "facing=east": {
+   "model": "kataklizm:block/bin",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "kataklizm:block/bin",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "kataklizm:block/bin",
+   "y": 270
+  }
+ }
+}

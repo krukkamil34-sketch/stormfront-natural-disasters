@@ -1,0 +1,11 @@
+{
+ "variants": {
+  "axis=z": {
+   "model": "kataklizm:block/asphalt_zebra"
+  },
+  "axis=x": {
+   "model": "kataklizm:block/asphalt_zebra",
+   "y": 90
+  }
+ }
+}

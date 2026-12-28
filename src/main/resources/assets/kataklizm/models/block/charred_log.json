@@ -1,7 +1,7 @@
 {
-  "parent": "minecraft:block/cube_column",
-  "textures": {
-    "end": "kataklizm:block/charred_log_top",
-    "side": "kataklizm:block/charred_log"
-  }
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "end": "kataklizm:block/charred_log_top",
+  "side": "kataklizm:block/charred_log"
+ }
 }

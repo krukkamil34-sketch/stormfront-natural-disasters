@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "kataklizm:block/hydrant"
+  },
+  "facing=east": {
+   "model": "kataklizm:block/hydrant",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "kataklizm:block/hydrant",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "kataklizm:block/hydrant",
+   "y": 270
+  }
+ }
+}

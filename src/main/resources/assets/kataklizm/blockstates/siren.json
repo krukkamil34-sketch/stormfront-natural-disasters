@@ -1,7 +1,10 @@
 {
-  "variants": {
-    "": {
-      "model": "kataklizm:block/siren"
-    }
+ "variants": {
+  "lit=false": {
+   "model": "kataklizm:block/siren"
+  },
+  "lit=true": {
+   "model": "kataklizm:block/siren_on"
   }
+ }
 }

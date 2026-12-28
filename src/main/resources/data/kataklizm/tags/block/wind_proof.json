@@ -1,0 +1,17 @@
+{
+ "values": [
+  "kataklizm:asphalt",
+  "kataklizm:asphalt_dash",
+  "kataklizm:asphalt_line",
+  "kataklizm:asphalt_parking",
+  "kataklizm:asphalt_zebra",
+  "kataklizm:cracked_asphalt",
+  "kataklizm:sidewalk",
+  "kataklizm:sidewalk_slab",
+  "kataklizm:reinforced_concrete",
+  "kataklizm:shelter_door",
+  "kataklizm:hydrant",
+  "kataklizm:rubble",
+  "kataklizm:charred_log"
+ ]
+}

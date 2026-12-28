@@ -1,5 +1,8 @@
 {
-  "values": [
-    "kataklizm:charred_log"
-  ]
+ "values": [
+  "kataklizm:charred_log",
+  "kataklizm:power_pole",
+  "kataklizm:power_pole_top",
+  "kataklizm:bench"
+ ]
 }

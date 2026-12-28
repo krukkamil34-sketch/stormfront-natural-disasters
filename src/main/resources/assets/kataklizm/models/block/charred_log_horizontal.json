@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column_horizontal",
+ "textures": {
+  "end": "kataklizm:block/charred_log_top",
+  "side": "kataklizm:block/charred_log"
+ }
+}

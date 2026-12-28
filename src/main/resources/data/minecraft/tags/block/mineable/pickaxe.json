@@ -1,5 +1,27 @@
 {
-  "values": [
-    "kataklizm:siren"
-  ]
+ "values": [
+  "kataklizm:asphalt",
+  "kataklizm:asphalt_dash",
+  "kataklizm:asphalt_line",
+  "kataklizm:asphalt_parking",
+  "kataklizm:asphalt_zebra",
+  "kataklizm:cracked_asphalt",
+  "kataklizm:sidewalk",
+  "kataklizm:sidewalk_slab",
+  "kataklizm:reinforced_concrete",
+  "kataklizm:siren",
+  "kataklizm:weather_station",
+  "kataklizm:guardrail",
+  "kataklizm:concrete_barrier",
+  "kataklizm:lamp_post",
+  "kataklizm:street_lamp",
+  "kataklizm:traffic_light",
+  "kataklizm:road_sign",
+  "kataklizm:sign_board",
+  "kataklizm:hydrant",
+  "kataklizm:bin",
+  "kataklizm:fuel_pump",
+  "kataklizm:ac_unit",
+  "kataklizm:shelter_door"
+ ]
 }

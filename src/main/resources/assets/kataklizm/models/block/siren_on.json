@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "top": "kataklizm:block/siren_top",
+  "bottom": "kataklizm:block/siren_top",
+  "side": "kataklizm:block/siren_on"
+ }
+}

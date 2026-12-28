@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "SSS"
+ ],
+ "key": {
+  "S": {
+   "item": "kataklizm:sidewalk"
+  }
+ },
+ "result": {
+  "id": "kataklizm:sidewalk_slab",
+  "count": 6
+ }
+}

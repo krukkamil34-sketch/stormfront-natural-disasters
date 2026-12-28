@@ -1,0 +1,11 @@
+{
+ "variants": {
+  "axis=z": {
+   "model": "kataklizm:block/asphalt_parking"
+  },
+  "axis=x": {
+   "model": "kataklizm:block/asphalt_parking",
+   "y": 90
+  }
+ }
+}

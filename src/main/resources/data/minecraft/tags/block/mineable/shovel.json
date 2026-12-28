@@ -1,5 +1,8 @@
 {
-  "values": [
-    "kataklizm:scorched_earth"
-  ]
+ "values": [
+  "kataklizm:scorched_earth",
+  "kataklizm:rubble",
+  "kataklizm:hail",
+  "kataklizm:sandbag"
+ ]
 }

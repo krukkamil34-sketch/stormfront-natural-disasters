@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "GCG",
+  "CGC",
+  "GCG"
+ ],
+ "key": {
+  "G": {
+   "item": "minecraft:gravel"
+  },
+  "C": {
+   "item": "minecraft:charcoal"
+  }
+ },
+ "result": {
+  "id": "kataklizm:asphalt",
+  "count": 16
+ }
+}
